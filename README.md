@@ -31,32 +31,11 @@ This repository is ideal for students, self-learners, and anyone preparing for c
 3. Change the inputs and observe how the output changes.
 4. Rewrite the program from memory to check your understanding.
 
-## Roadmap
-
-Upcoming additions include recursion and backtracking practice, searching and sorting algorithms, linked lists, stacks, queues, and trees, along with more problems for each topic.
-
 ## Contributing
 
 Found a bug or a cleaner approach? Feel free to open an issue or submit a pull request. Suggestions are always welcome.
 
 ## About
-
-All code in this repository is written by me as part of my C++ learning journey. I'll keep adding new programs and topics, so star the repo and check back often.
-
-Happy coding, and keep on learning!
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 All code in this repository is written by me as part of my C++ learning journey. I'll keep adding new programs and topics, so star the repo and check back often.
 
