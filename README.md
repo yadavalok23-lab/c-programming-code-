@@ -1,6 +1,6 @@
-# C++ Fundamentals and DSA Foundation
+# C++ Fundamentals 
 
-Welcome! This repository is my collection of clear, well-commented C++ programs, written to build strong fundamentals and make learning Data Structures and Algorithms (DSA) easier.
+Welcome! This repository is my collection of clear, well-commented C++ programs, written to build strong fundamentals.
 
 Strong basics make everything else simpler. Instead of memorizing solutions, this repo focuses on understanding how and why code works, one concept at a time.
 
@@ -11,13 +11,11 @@ Strong basics make everything else simpler. Instead of memorizing solutions, thi
 - Functions: parameters, return values, scope, and recursion
 - Arrays and Strings: traversal, searching, sorting, and common problems
 - Pointers and References: how memory works in C++
-- DSA Foundations: problems that apply these concepts step by step
 
 ## Why This Repo?
 
 - Beginner-friendly: simple code with helpful comments
 - Concept-first: each program explains one idea clearly
-- DSA-ready: every topic is a stepping stone toward problem solving
 - Organized: folders follow a logical learning order
 
 ## Who Is This For?
